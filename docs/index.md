@@ -19,7 +19,7 @@ The machine-readable heart of CultureTechLens, documented in one place.
 
 ## Cite it
 
-Concept DOI: [10.5281/zenodo.23403147](https://doi.org/10.5281/zenodo.23403147) (always resolves to the current version) · Current dataset release v2.1: [10.5281/zenodo.23822179](https://doi.org/10.5281/zenodo.23822179) · [`CITATION.cff`](../CITATION.cff)
+Concept DOI: [10.5281/zenodo.23403147](https://doi.org/10.5281/zenodo.23403147) (always resolves to the current version) · Current dataset release v2.2: [10.5281/zenodo.24638368](https://doi.org/10.5281/zenodo.24638368) · [`CITATION.cff`](../CITATION.cff)
 
 ## License
 

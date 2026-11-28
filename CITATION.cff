@@ -23,7 +23,7 @@ identifiers:
     description: "The CultureTechLens Index — Edition 2026-10 (concept DOI — cite this; v1 10.5281/zenodo.23081630 · v2 10.5281/zenodo.23612639)"
   - type: doi
     value: "10.5281/zenodo.23403147"
-    description: "CultureTechLens Black Cultural Knowledge Graph v1.3 (snapshot, 2026-10-16)"
+    description: "CultureTechLens Black Cultural Knowledge Graph — concept DOI (cite this; always resolves to the current version). Current version: v2.2, 10.5281/zenodo.24638368 (2026-11-28). Earlier version-line releases: v2.1, 10.5281/zenodo.23822179 (2026-10-30); v1.3 snapshot (2026-10-16)."
   - type: doi
     value: "10.5281/zenodo.23253532"
     description: "CTL Black Cultural Knowledge Graph — Public Edition (snapshot, 2026-10-06)"
