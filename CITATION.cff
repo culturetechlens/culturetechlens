@@ -11,6 +11,8 @@ authors:
 repository-code: "https://github.com/culturetechlens/culturetechlens"
 url: "https://culturetechlens.com"
 license: CC-BY-4.0
+version: "2.2"
+date-released: "2026-12-21"
 keywords:
   - black-cultural-intelligence
   - knowledge-graph
